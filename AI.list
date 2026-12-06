@@ -74,6 +74,7 @@ DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,openrouter.ai
 DOMAIN,copilot.microsoft.com
 DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,instagram.com
 # ============================================================
 # 6. 少量固定 IP（原清单保留，非 DNS 依赖场景）
 # ============================================================
