@@ -117,3 +117,4 @@ IP-CIDR,64.23.132.171/32,no-resolve
 # DOMAIN-SUFFIX,deepseek.com
 DOMAIN-SUFFIX,manus.im
 DOMAIN-SUFFIX,manuscdn.com
+DOMAIN-SUFFIX,pachat.ai
