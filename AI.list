@@ -85,7 +85,7 @@ IP-CIDR,64.23.132.171/32,no-resolve
 # 7. 已剔除项（留档备查，如需恢复取消注释即可）
 # ============================================================
 # IP-ASN,20473,no-resolve                      # Vultr 整片机房，误伤面太大
-DOMAIN-SUFFIX,meta.com                       # 同上
+# DOMAIN-SUFFIX,meta.com                       # 同上
 # DOMAIN-SUFFIX,bing.com                       # 必应全站，非 AI
 # DOMAIN,browser-intake-datadoghq.com           # 埋点
 # DOMAIN,static.cloudflareinsights.com          # 埋点
@@ -118,3 +118,4 @@ DOMAIN-SUFFIX,meta.com                       # 同上
 DOMAIN-SUFFIX,manus.im
 DOMAIN-SUFFIX,manuscdn.com
 DOMAIN-SUFFIX,pachat.ai
+DOMAIN-SUFFIX,auth.meta.com
